@@ -1,0 +1,21 @@
+instance,original_node_index_s,original_node_index_t,source_raw_bus_id,target_raw_bus_id,source_region,target_region,source_in_file,target_in_file,Group1_Western,Group2_Central,Group3_Eastern,Group4_Southern,changed_label_mapping,random_seed
+ESN_2T_K4_r01.txt,220,235,541,601,Central Europe,Central Europe,0,844,19,532,29,263,0->220; 220->0; 235->844; 844->235,Unknown
+ESN_2T_K4_r02.txt,259,80,676,189,Central Europe,Central Europe,0,844,19,532,29,263,0->259; 80->844; 259->0; 844->80,Unknown
+ESN_2T_K4_r03.txt,478,486,3361,3376,Central Europe,Central Europe,0,844,19,532,29,263,0->478; 478->0; 486->844; 844->486,Unknown
+ESN_2T_K4_r04.txt,622,361,4462,2851,Southern Europe,Southern Europe,0,844,19,534,29,261,0->622; 361->844; 622->0; 844->361,Unknown
+ESN_2T_K4_r05.txt,143,392,292,2939,Central Europe,Southern Europe,0,844,19,533,29,262,0->143; 143->0; 392->844; 844->392,Unknown
+ESN_2T_K4_r06.txt,683,694,4563,4591,Southern Europe,Southern Europe,0,844,19,534,29,261,0->683; 683->0; 694->844; 844->694,Unknown
+ESN_2T_K4_r07.txt,683,562,4563,3854,Southern Europe,Southern Europe,0,844,19,534,29,261,0->683; 562->844; 683->0; 844->562,20261223
+ESN_2T_K4_r08.txt,519,680,3422,4557,Central Europe,Central Europe,0,844,19,532,29,263,0->519; 519->0; 680->844; 844->680,20261223
+ESN_2T_K4_r09.txt,70,569,125,3879,Western Europe,Central Europe,0,844,18,533,29,263,0->70; 70->0; 569->844; 844->569,20261223
+ESN_2T_K4_r10.txt,749,807,4692,4792,Southern Europe,Southern Europe,0,844,19,534,29,261,0->749; 749->0; 807->844; 844->807,20261223
+ESN_2T_K4_r11.txt,105,103,226,223,Central Europe,Central Europe,0,844,19,532,29,263,0->105; 103->844; 105->0; 844->103,20261223
+ESN_2T_K4_r12.txt,120,171,253,357,Central Europe,Central Europe,0,844,19,532,29,263,0->120; 120->0; 171->844; 844->171,20261223
+ESN_2T_K4_r13.txt,566,666,3870,4535,Central Europe,Southern Europe,0,844,19,533,29,262,0->566; 566->0; 666->844; 844->666,20261223
+ESN_2T_K4_r14.txt,280,525,728,3433,Central Europe,Central Europe,0,844,19,532,29,263,0->280; 280->0; 525->844; 844->525,20261223
+ESN_2T_K4_r15.txt,28,724,48,4636,Central Europe,Central Europe,0,844,19,532,29,263,0->28; 28->0; 724->844; 844->724,20261223
+ESN_2T_K4_r16.txt,348,46,2814,72,Southern Europe,Central Europe,0,844,19,533,29,262,0->348; 46->844; 348->0; 844->46,20261223
+ESN_2T_K4_r17.txt,661,306,4523,2669,Central Europe,Southern Europe,0,844,19,533,29,262,0->661; 306->844; 661->0; 844->306,20261223
+ESN_2T_K4_r18.txt,520,40,3423,61,Central Europe,Central Europe,0,844,19,532,29,263,0->520; 40->844; 520->0; 844->40,20261223
+ESN_2T_K4_r19.txt,77,503,185,3400,Central Europe,Central Europe,0,844,19,532,29,263,0->77; 77->0; 503->844; 844->503,20261223
+ESN_2T_K4_r20.txt,531,527,3450,3442,Central Europe,Central Europe,0,844,19,532,29,263,0->531; 527->844; 531->0; 844->527,20261223
